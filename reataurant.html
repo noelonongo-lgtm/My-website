@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasty Bites Restaurant</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: #d35400;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .hero {
+      height: 350px;
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop') center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      width: 250px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 15px 0 10px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #d35400;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      background: #e67e22;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Noel's delicacies and beverages</h1>
+    <p>Delicious Food & Cozy Atmosphere</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    Welcome to Tasty Bites
+  </section>
+
+  <section class="container">
+    <h2>Our Popular Dishes</h2>
+
+    <div class="menu">
+
+      <div class="card">
+        <img src="food 1.webp" alt="Pizza">
+        <h3>healthy foods</h3>
+        <p>Fresh and healthy food.</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+
+      <div class="card">
+        <img src="food 2.webp" alt="Burger">
+        <h3>shawarma</h3>
+        <p>Juicy and delicious shawarma.</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+
+      <div class="card">
+        <img src="WhatsApp Image 2026-05-25 at 09.57.08.jpeg" alt="Salad">
+        <h3>Healthy Salad</h3>
+        <p>Fresh vegetables with special dressing.</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Tasty Bites Restaurant | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
